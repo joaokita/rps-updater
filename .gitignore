@@ -1,0 +1,9 @@
+# Build results
+bin/
+obj/
+.obj/
+RpsUpdated/obj/
+Helpers/obj/
+
+# Visual Studio
+.vs/

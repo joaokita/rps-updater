@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="CompanyComparer/CompanyComparer.csproj" Id="c51695bc-8e24-424a-bb0e-e789655083c9" />
+  <Project Path="Helpers/Helpers.csproj" Id="65831367-d5e5-4779-b971-28bc75a45cc9" />
+  <Project Path="MigrateMissing/MigrateMissing.csproj" Id="de189444-efcf-42a6-801c-6dbf3723493a" />
+  <Project Path="RpsUpdated/RpsUpdated.csproj" />
+</Solution>
